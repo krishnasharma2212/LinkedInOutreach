@@ -13,3 +13,4 @@ runs/
 *.log
 .DS_Store
 Thumbs.db
+docs/readme_preview.html
