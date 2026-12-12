@@ -1,0 +1,55 @@
+# Copy to salesman.toml and make it yours. The agent reads this before every run; nothing about you is hard-coded.
+
+[you]
+name = "Your Name"
+linkedin_name = "Your Name"          # exactly as LinkedIn shows YOUR name in a chat (tells your messages from theirs)
+company = "Your Studio"
+offer = "Websites that bring small businesses new enquiries"   # what you sell, one plain line
+# Only TRUE facts. The agent may use these when someone asks what you do; it never invents clients or numbers.
+proof = [
+  "Built 30+ websites for local businesses since 2022",
+  "Average project live in 3 weeks",
+]
+meeting = "a 15-minute call"
+price_policy = "Never put a price in a message. If they ask, say it depends on scope and offer a call."
+
+[targets]
+titles = ["Owner", "Founder", "CEO", "Managing Director"]
+industries = ["logistics", "construction", "manufacturing", "accounting", "interior design"]
+countries = ["Germany", "Netherlands", "Lithuania"]
+company_size = "11-200 employees"
+skip = ["students", "one-person businesses", "recruiters", "people who sell what you sell"]
+
+[messages]
+language = "English"                  # write in their language if you can; replies follow the language they use
+tone = "warm, plain, short. Like a person, not a brochure."
+
+[approval]
+first_messages = true                 # true = every first message waits for ✅ Send on Telegram. Replies ALWAYS wait.
+
+[followups]                           # ONE follow-up after `followup_after_days` of silence. {greet} = their name
+hook = "{greet}, just bumping this up in case it got buried. No pressure at all."
+pain = "{greet}, did you get a chance to think about it? Happy to share what worked for others in {field}."
+deepen = "{greet}, quick one: would a short call next week be useful, or is now not the right time?"
+
+[limits]
+start_date = 2026-12-15               # your first invite day: the first `ramp_days` use the smaller invite limit
+invites_per_day_start = 15
+invites_per_day = 25
+ramp_days = 14
+messages_per_day = 25
+first_messages_per_run = 6
+sends_per_run = 4
+followup_after_days = 4
+close_after_days = 7
+withdraw_invites_after_days = 21
+min_gap_seconds = 25                  # random pause between two people: 25-55 s
+max_gap_seconds = 55
+max_message_chars = 1100
+
+[schedule]
+timezone = "Europe/Berlin"            # YOUR TARGETS' time zone: messages arrive in their working hours
+days = ["Mon", "Tue", "Wed", "Thu", "Fri"]
+from_hour = 9
+to_hour = 17
+check_every_hours = 2

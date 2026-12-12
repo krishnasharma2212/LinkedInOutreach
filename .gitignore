@@ -1,0 +1,15 @@
+# secrets + personal data: never commit
+.env
+salesman.toml
+data/
+*.csv
+!examples/*.csv
+# runtime
+__pycache__/
+*.pyc
+.pytest_cache/
+.playwright-mcp/
+runs/
+*.log
+.DS_Store
+Thumbs.db

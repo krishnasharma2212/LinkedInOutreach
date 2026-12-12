@@ -1,0 +1,26 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -m salesman:*)",
+      "Bash(python3 -m salesman:*)",
+      "Bash(python scheduler/notify.py:*)",
+      "Bash(python3 scheduler/notify.py:*)",
+      "Read(./**)",
+      "Write(./data/**)",
+      "Edit(./data/**)",
+      "mcp__playwright__browser_run_code_unsafe",
+      "mcp__playwright__browser_tabs",
+      "mcp__playwright__browser_navigate",
+      "mcp__playwright__browser_snapshot",
+      "mcp__playwright__browser_wait_for"
+    ],
+    "deny": [
+      "Read(./.env)",
+      "Read(./.env.*)",
+      "Bash(cat:*)",
+      "Edit(./salesman/**)",
+      "Edit(./PLAYBOOK.md)",
+      "Edit(./salesman.toml)"
+    ]
+  }
+}
